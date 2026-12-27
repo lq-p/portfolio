@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <style>
-    .ground { fill: #10161F }
-    @media (prefers-color-scheme: dark) { .ground { fill: #2A5FB0 } }
+    .ground { fill: #10264A }
+    @media (prefers-color-scheme: dark) { .ground { fill: #2B518C } }
   </style>
   <rect class="ground" width="32" height="32" rx="7"/>
-  <circle cx="16" cy="16" r="5.5" fill="#FFD21F"/>
+  <circle cx="16" cy="16" r="5.5" fill="#F2CC45"/>
 </svg>
